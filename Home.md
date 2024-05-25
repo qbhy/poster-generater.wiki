@@ -42,9 +42,9 @@ $ docker run -d -p 8000:8000 qbhy/poster-generator:latest
 ## 下载
 1. 下载 jar 包  
     ```bash
-    $ wget http://static.janguly.com/poster-2.2.4.jar
+    $ wget https://github.com/qbhy/poster-generater/releases/download/v2.6.0/poster-2.6.0.jar
     ```
-    > 你也可以 [点击下载](http://static.janguly.com/poster-2.2.4.jar)
+    > 你也可以 [点击下载](https://github.com/qbhy/poster-generater/releases/download/v2.6.0/poster-2.6.0.jar)
 2. 克隆代码
     ```bash
     $ git clone https://github.com/qbhy/poster-generater.git

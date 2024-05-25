@@ -36,7 +36,7 @@
 
 ## 使用docker快速启动
 ```bash
-$ docker run -d -p 8000:8000 qbhy/poster-generater:latest
+$ docker run -d -p 8000:8000 qbhy/poster-generator:latest
 ```
 
 ## 下载
